@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Top-Left Corner -->
+    <item android:bottom="96dp" android:right="96dp">
+        <shape>
+            <stroke android:width="2dp" android:color="@color/status_red" />
+            <padding android:left="8dp" android:top="8dp" />
+        </shape>
+    </item>
+    <!-- Top-Right Corner -->
+    <item android:bottom="96dp" android:left="96dp">
+        <shape>
+            <stroke android:width="2dp" android:color="@color/status_red" />
+        </shape>
+    </item>
+    <!-- Bottom-Left Corner -->
+    <item android:top="96dp" android:right="96dp">
+        <shape>
+            <stroke android:width="2dp" android:color="@color/status_red" />
+        </shape>
+    </item>
+    <!-- Bottom-Right Corner -->
+    <item android:top="96dp" android:left="96dp">
+        <shape>
+            <stroke android:width="2dp" android:color="@color/status_red" />
+        </shape>
+    </item>
+</layer-list>

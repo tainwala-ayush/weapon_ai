@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator
+        android:propertyName="alpha"
+        android:duration="100"
+        android:valueFrom="0"
+        android:valueTo="1"
+        android:valueType="floatType" />
+    <objectAnimator
+        android:propertyName="translateY"
+        android:duration="1000"
+        android:startOffset="100"
+        android:valueFrom="0"
+        android:valueTo="40"
+        android:valueType="floatType" />
+    <objectAnimator
+        android:propertyName="alpha"
+        android:duration="100"
+        android:startOffset="1100"
+        android:valueFrom="1"
+        android:valueTo="0"
+        android:valueType="floatType" />
+</set>

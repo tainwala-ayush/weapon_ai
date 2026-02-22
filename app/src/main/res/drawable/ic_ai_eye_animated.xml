@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_ai_eye">
+    <target
+        android:name="iris_group"
+        android:animation="@animator/iris_pulse" />
+</animated-vector>
